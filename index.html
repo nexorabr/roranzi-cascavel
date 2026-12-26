@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rô Ranzi Confeitaria Artesanal | Cascavel</title>
+<meta name="description" content="Bolos e tortas artesanais em Cascavel. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vidaloka&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2a1512;--cacau2:#3d1f1a;--rosa:#eaa9a3;--rosa2:#f6d9d4;--cereja:#b3202c;--nuvem:#cfe3ec;--azul:#1f4a63;--creme:#fbf3ea;--tx:#2a1512;--m:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:'Mulish',system-ui,sans-serif;color:var(--tx);background:var(--creme);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Vidaloka',serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--cereja);color:#fff;font-weight:800;text-decoration:none;letter-spacing:.02em;border-radius:4px;border:2px solid var(--cereja)}
+.btn.b2{background:transparent;color:var(--cereja)}
+.c0 .btn.b2{color:var(--cacau);border-color:var(--cacau)}
+.btn.ghost{background:transparent;border-color:var(--rosa);color:var(--rosa)}
+.wrap{padding:0 var(--m)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:10px var(--m);background:var(--cacau);color:var(--rosa2)}
+.bar b{font-family:'Vidaloka',serif;font-weight:400;font-size:20px}
+.bar .btn{min-height:40px;padding:0 16px;font-size:14px}
+/* topo */
+.topo{background:var(--cacau);color:var(--rosa2);position:relative}
+.topo .hf{aspect-ratio:1/1.05}.topo .pic{height:100%}
+.topo .pic img{width:100%;height:100%;object-fit:cover}
+.fita{height:14px;background:repeating-linear-gradient(90deg,var(--cereja) 0 28px,var(--rosa) 28px 56px)}
+.topo .tx{padding:34px var(--m) 46px}
+.topo .sel{display:inline-block;color:var(--rosa);font-weight:800;letter-spacing:.16em;font-size:12px;text-transform:uppercase;margin-bottom:14px}
+.topo h1{font-size:clamp(40px,11.5vw,66px);color:#fff;margin-bottom:18px}
+.topo h1 em{color:var(--rosa);font-style:normal}
+.topo p.l{max-width:34ch;margin-bottom:26px;color:var(--rosa2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* nota */
+.nota{background:var(--rosa);color:var(--cacau);padding:26px var(--m);display:flex;align-items:center;gap:18px}
+.nota strong{font-family:'Vidaloka',serif;font-weight:400;font-size:64px;line-height:1}
+.nota span{font-weight:800;line-height:1.3}
+/* vitrine */
+.vit{padding:64px 0 0}
+.vit>header{padding:0 var(--m) 34px}
+.rot{font-weight:800;letter-spacing:.16em;font-size:12px;text-transform:uppercase;color:var(--cereja);display:block;margin-bottom:12px}
+.vit h2,.det h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9.5vw,52px)}
+.card{display:block}
+.card .pic{aspect-ratio:5/6;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:26px var(--m) 46px;position:relative}
+.c0{background:var(--rosa2)}.c1{background:var(--creme)}
+.card .num{font-family:'Vidaloka',serif;color:var(--cereja);font-size:18px;display:block;margin-bottom:8px}
+.card h3{font-size:32px;margin-bottom:10px}
+.card p{margin-bottom:22px;max-width:36ch}
+.card .pic{border-bottom:10px solid var(--cereja)}
+/* detalhe faixa azul */
+.band{background:var(--nuvem);color:var(--azul);padding:64px 0 0}
+.band .wrap{padding-bottom:30px}
+.band h2{font-size:clamp(34px,9.5vw,52px);margin-bottom:14px}
+.band .rot{color:var(--azul)}
+.band .bp{aspect-ratio:16/10}.band .pic{height:100%}
+.band .pic img{width:100%;height:100%;object-fit:cover}
+/* frase */
+.frase{background:var(--cacau);color:#fff;padding:84px var(--m) 90px;text-align:left}
+.frase p{font-family:'Vidaloka',serif;font-size:clamp(32px,9vw,50px);line-height:1.16;max-width:16em}
+.frase p span{color:var(--rosa)}
+.frase small{display:block;margin-top:28px;color:var(--rosa);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+/* galeria */
+.det{padding:64px var(--m) 70px;background:var(--creme)}
+.det header{margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid figure{position:relative;min-width:0}
+.grid img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.grid figure:nth-child(3n+1){grid-column:1/-1}
+.grid figure:nth-child(3n+1) img{aspect-ratio:16/10}
+.grid figcaption{margin-top:8px;font-weight:800;font-size:14px;letter-spacing:.03em}
+.grid:after{content:""}
+/* depoimentos */
+.dep{background:var(--rosa2);padding:64px var(--m)}
+.dep h2{margin-bottom:28px}
+blockquote{background:#fff;padding:26px 22px;margin-bottom:16px;border-left:8px solid var(--cereja)}
+blockquote p{white-space:pre-line;margin:10px 0 14px;font-size:16px}
+blockquote cite{font-style:normal;font-weight:800;font-size:14px;color:var(--cereja)}
+.est{color:var(--cereja);letter-spacing:.2em}
+/* pedido */
+.ped{background:var(--cacau);color:var(--rosa2);padding:70px var(--m)}
+.ped .rot{color:var(--rosa)}
+.ped h2{color:#fff;margin-bottom:12px}
+.ped p.i{margin-bottom:26px}
+[data-pedido] fieldset{border:0;margin-bottom:22px;display:grid;gap:10px}
+[data-pedido] legend{font-weight:800;margin-bottom:12px}
+[data-pedido] label{display:block}
+[data-pedido] fieldset label{padding:14px 16px;border:2px solid var(--cacau2);background:var(--cacau2);color:var(--rosa2);font-weight:600}
+[data-pedido] fieldset label:has(input[type=checkbox]:checked){background:var(--rosa);border-color:var(--rosa);color:var(--cacau)}
+[data-pedido] label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+[data-pedido] input[type=text]{margin:8px 0 20px;padding:12px 14px;border:2px solid var(--cacau2);background:#fff;color:var(--cacau);font-family:inherit}
+[data-msg]{background:var(--cacau2);padding:16px;margin-bottom:22px;border-left:6px solid var(--rosa);font-size:16px}
+/* duvidas */
+.duv{padding:64px var(--m);background:var(--creme)}
+.duv h2{margin-bottom:24px}
+details{border-top:2px solid var(--cacau)}
+details:last-of-type{border-bottom:2px solid var(--cacau)}
+summary{font-weight:800;padding:8px 0;font-size:18px}
+details p{padding:0 0 20px;max-width:40ch}
+/* horario */
+.hor{background:var(--nuvem);color:var(--azul);padding:64px var(--m) 130px}
+.hor .rot{color:var(--azul)}
+.hor h2{margin-bottom:22px}
+.hor ul{list-style:none;margin:0 0 30px;border-top:2px solid var(--azul)}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(31,74,99,.35)}
+.hor address{font-style:normal;font-weight:800;margin-bottom:22px;font-size:18px}
+.hor .btn{background:var(--azul);border-color:var(--azul)}
+.rod{background:var(--cacau);color:var(--rosa2);padding:30px var(--m) 110px;font-size:14px}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(min-width:900px){
+ body{font-size:18px}
+ .topo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:calc(100vh - 62px)}
+ .topo .hf{order:2;aspect-ratio:auto;height:100%}.topo .tx{order:1;align-self:center;padding:60px 6vw}
+ .fita{display:none}
+ .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .card .pic{aspect-ratio:auto;min-height:620px;border-bottom:0}
+ .card:nth-child(even) .pic{order:2}
+ .card .ct{align-self:center;padding:40px 7vw}
+ .band .bp{aspect-ratio:21/8}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .grid figure:nth-child(3n+1){grid-column:auto}.grid figure:nth-child(3n+1) img{aspect-ratio:3/4}
+ .vit>header,.det header,.band .wrap{max-width:900px}
+ .dep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.dep h2{grid-column:1/-1}.dep blockquote{margin:0}
+ .fixo{display:none}
+}
+</style>
+</head>
+<body>
+<div class="bar"><b>Rô Ranzi</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div>
+<main>
+<section class="topo">
+ <div class="hf" data-entra="foto"><div class="pic"><img src="img/flores.jpg" alt="Bolo de cobertura rosa com flores no topo" width="1150" height="1200"></div></div>
+ <div class="tx">
+  <span class="sel" data-abre="0">Confeitaria artesanal · Cascavel</span>
+  <h1 data-abre="1">Bolos e tortas com <em>assinatura</em> de quem faz</h1>
+  <p class="l" data-abre="2">Escolha o seu, conte a ocasião e peça direto pelo WhatsApp.</p>
+  <div class="cta" data-cta-topo data-abre="3"><a class="btn" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer meu pedido</a><a class="btn ghost" data-btn href="#vitrine">Ver os bolos</a></div>
+ </div>
+</section>
+<div class="fita"></div>
+<div class="nota"><strong>5,0</strong><span>nota no Google<br>137 avaliações de clientes</span></div>
+
+<section class="vit" id="vitrine">
+ <header><span class="rot">A vitrine</span><h2>Cinco para começar a escolher</h2></header>
+ <article class="card c1" data-entra="foto"><div class="pic"><img src="img/flores.jpg" alt="Bolo de flores" width="1000" height="1200" loading="lazy"></div>
+<div class="ct"><span class="num">01</span><h3>Bolo de flores</h3><p>Cobertura rosa suave com flores no topo e crocante na base.</p><a class="btn b2" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20flores.%20Quais%20os%20valores%20e%20a%20data%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card c0" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Torta de morango" width="1000" height="1200" loading="lazy"></div>
+<div class="ct"><span class="num">02</span><h3>Torta de morango</h3><p>Creme em rosetas coroado com morangos e florzinhas.</p><a class="btn b2" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20torta%20de%20morango.%20Quais%20os%20valores%20e%20a%20data%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card c1" data-entra="foto"><div class="pic"><img src="img/merengada.jpg" alt="Torta merengada" width="1000" height="1200" loading="lazy"></div>
+<div class="ct"><span class="num">03</span><h3>Torta merengada</h3><p>Merengue maçaricado em camadas, com lascas de chocolate branco no topo.</p><a class="btn b2" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20torta%20merengada.%20Quais%20os%20valores%20e%20a%20data%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card c0" data-entra="foto"><div class="pic"><img src="img/nuvens.jpg" alt="Bolo de nuvens azul" width="1000" height="1200" loading="lazy"></div>
+<div class="ct"><span class="num">04</span><h3>Bolo de nuvens azul</h3><p>Balões, pipa e nuvens no topo, em tons de azul.</p><a class="btn b2" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20nuvens%20azul.%20Quais%20os%20valores%20e%20a%20data%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card c1" data-entra="foto"><div class="pic"><img src="img/choco.jpg" alt="Bolo de chocolate com laço" width="1000" height="1200" loading="lazy"></div>
+<div class="ct"><span class="num">05</span><h3>Bolo de chocolate com laço</h3><p>Lascas de chocolate em volta, cerejas no topo e laço vermelho.</p><a class="btn b2" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20chocolate%20com%20la%C3%A7o.%20Quais%20os%20valores%20e%20a%20data%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</section>
+
+<section class="band">
+ <div class="wrap"><span class="rot">De pertinho</span><h2>Merengue que vira rosa</h2><p>Cada bico de confeiteiro no lugar, e o maçarico por cima.</p></div>
+ <div class="bp" data-entra="foto"><div class="pic"><img src="img/d-merengue.jpg" alt="Cobertura de merengue em formato de rosas, maçaricada" width="1001" height="562" loading="lazy"></div></div>
+</section>
+
+<section class="frase"><p data-palavras>Cada bolo sai da cozinha da Rô com cara de festa e capricho no acabamento.</p><small>Rô Ranzi · Cascavel, PR</small></section>
+
+<section class="det">
+ <header><span class="rot">Detalhes</span><h2>O que não cabe em foto de longe</h2></header>
+ <div class="grid"><figure><img src="img/d-flor.jpg" alt="Flor no topo" loading="lazy"><figcaption>Flor no topo</figcaption></figure><figure><img src="img/d-morango.jpg" alt="Morango e flor" loading="lazy"><figcaption>Morango e flor</figcaption></figure><figure><img src="img/d-merengue.jpg" alt="Merengue em rosas" loading="lazy"><figcaption>Merengue em rosas</figcaption></figure><figure><img src="img/d-listras.jpg" alt="Maçarico em listras" loading="lazy"><figcaption>Maçarico em listras</figcaption></figure><figure><img src="img/d-baloes.jpg" alt="Balões de papel" loading="lazy"><figcaption>Balões de papel</figcaption></figure><figure><img src="img/d-laco.jpg" alt="Laço vermelho" loading="lazy"><figcaption>Laço vermelho</figcaption></figure><figure><img src="img/d-cereja.jpg" alt="Cerejas" loading="lazy"><figcaption>Cerejas</figcaption></figure></div>
+</section>
+
+<section class="dep">
+ <h2>Quem deu 5 estrelas</h2>
+ <blockquote><div class="est" aria-label="5 estrelas">★★★★★</div><p>Uma experiência simplesmente maravilhosa! A confeiteira é uma pessoa incrível, extremamente atenciosa, cuidadosa e admirável. Dá para perceber o carinho e a dedicação em cada detalhe do trabalho.
+
+O bolo estava simplesmente perfeito! Muito bem feito, com uma decoração impecável e linda, além de ter vindo muito bem embalado e protegido. E o sabor? Absurdo de tão bom! 😍 Dá para sentir que são utilizados ingredientes de ótima qualidade e que tudo é feito com muito cuidado e amor.
+
+Todos que provaram elogiaram e, literalmente, repetiram! Foi um sucesso absoluto. 💕 Com certeza é um trabalho feito com muito amor, capricho e excelência. Recomendo de olhos fechados e com certeza farei novos pedidos!</p><cite>Fernanda D., no Google</cite></blockquote><blockquote><div class="est" aria-label="5 estrelas">★★★★★</div><p>A Ro faz com muito profissionalismo e muito carinho todas as gostosuras que saem das mãos dela. Aliás,  nos momentos mais especiais de minha família é “uhhhh que delícia” todo bolo rsrs. É muito sabor e amor envolvido. 🥰</p><cite>Cris L., no Google</cite></blockquote><blockquote><div class="est" aria-label="5 estrelas">★★★★★</div><p>Atendimento top, a Rô sugeriu o sabor do bolo, e então pedi o  sabor sugerido de amora e chocolate branco, uma delicia, só elogios. Sabe aquele bolo leve que a gente coloca na boca e ele derrete junto com o recheio, ainda pensa numa fatia linda com a cores de amora, huhuhuhummmm que delicia! É de dar água na boca!!! Grata Rô!</p><cite>Marizani D., no Google</cite></blockquote><blockquote><div class="est" aria-label="5 estrelas">★★★★★</div><p>pedi um um bolo 4 leites com morango e o bolo era simplesmente sensacional, a mistura dos sabores era na medida exata, sem sem enjoativo e com muito sabor. Recomendo para quem gosta de bolo com frutas👏🏻</p><cite>Isabelly Q., no Google</cite></blockquote><blockquote><div class="est" aria-label="5 estrelas">★★★★★</div><p>O melhor bolo do mundo!
+( extremamente saboroso)
+O melhor atendimento!
+(Extremamente pontuais)
+Uma mistura de sabor, qualidade e muito amor!</p><cite>Leticia B., no Google</cite></blockquote>
+</section>
+
+<section class="ped" id="pedido">
+ <span class="rot">Monte o pedido</span><h2>Escolha e a mensagem se escreve sozinha</h2>
+ <p class="i">Marque o que você quer. Ao tocar em enviar, o WhatsApp abre com tudo pronto.</p>
+ <form data-pedido="5545999729104" data-oi="Oi, Rô! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e a data?">
+  <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de flores" checked>Bolo de flores</label><label><input type="checkbox" value="torta de morango">Torta de morango</label><label><input type="checkbox" value="torta merengada">Torta merengada</label><label><input type="checkbox" value="bolo de nuvens azul">Bolo de nuvens azul</label><label><input type="checkbox" value="bolo de chocolate com laço">Bolo de chocolate com laço</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Rô! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5545999729104" target="_blank" rel="noopener" style="width:100%">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="duv">
+ <h2>Dúvidas</h2>
+ <details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp. Monte o pedido acima ou toque em "Pedir este" no bolo que escolheu.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o bolo escolhido.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Posso encomendar um bolo diferente dos da vitrine?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Dá para ir até a confeitaria?</summary><p>Fica na R. Agenor Didoni Souto, 998, bairro Canadá. Avise antes pelo WhatsApp.</p></details>
+</section>
+
+<section class="hor">
+ <span class="rot">Horário e endereço</span><h2>Quando e onde</h2>
+ <ul><li><span>Segunda-feira</span><b>09:00 – 19:00</b></li><li><span>Terça-feira</span><b>09:00 – 19:00</b></li><li><span>Quarta-feira</span><b>09:00 – 19:00</b></li><li><span>Quinta-feira</span><b>09:00 – 19:00</b></li><li><span>Sexta-feira</span><b>09:00 – 19:00</b></li><li><span>Sábado</span><b>09:00 – 15:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+ <address>R. Agenor Didoni Souto, 998<br>Canadá, Cascavel - PR<br>CEP 85813-592</address>
+ <a class="btn" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site.%20Pode%20me%20passar%20os%20valores%20e%20as%20datas%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+</main>
+<footer class="rod">Rô Ranzi Confeitaria Artesanal · Cascavel, PR · (45) 99972-9104</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="https://wa.me/5545999729104?text=Oi%2C%20R%C3%B4%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
